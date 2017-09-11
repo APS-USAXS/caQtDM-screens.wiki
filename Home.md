@@ -1,3 +1,2 @@
-Welcome to the caQtDM-screens wiki!
-
-Look for the FAQ
+* [How to ...](README.md)
+* [Frequently Asked Questions](faq)
